@@ -1,0 +1,20 @@
+# Vivado: project và file sinh ra, tạo lại được theo README.md
+*.xpr
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+.Xil/
+*.jou
+*.log
+*.str
+dfx_runtime.txt
+pipeline_delay.txt
+
+# File tạm của Office và draw.io
+~$*
+~WRL*.tmp
+*.bkp

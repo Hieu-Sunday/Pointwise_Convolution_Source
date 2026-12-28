@@ -1,0 +1,31 @@
+# ILA chup dang song o 100 MHz. Chi bat khi clk_out1 = 100 MHz, khong dung thi Disable File
+create_debug_core u_ila_0 ila
+set_property ALL_PROBE_SAME_MU true [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU_CNT 2 [get_debug_cores u_ila_0]
+set_property C_ADV_TRIGGER false [get_debug_cores u_ila_0]
+set_property C_DATA_DEPTH 2048 [get_debug_cores u_ila_0]
+set_property C_EN_STRG_QUAL true [get_debug_cores u_ila_0]
+set_property C_INPUT_PIPE_STAGES 0 [get_debug_cores u_ila_0]
+set_property C_TRIGIN_EN false [get_debug_cores u_ila_0]
+set_property C_TRIGOUT_EN false [get_debug_cores u_ila_0]
+set_property port_width 1 [get_debug_ports u_ila_0/clk]
+connect_debug_port u_ila_0/clk [get_nets [list Clk_core]]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe0]
+set_property port_width 32 [get_debug_ports u_ila_0/probe0]
+connect_debug_port u_ila_0/probe0 [get_nets [list {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[0]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[1]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[2]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[3]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[4]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[5]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[6]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[7]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[8]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[9]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[10]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[11]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[12]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[13]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[14]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[15]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[16]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[17]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[18]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[19]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[20]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[21]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[22]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[23]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[24]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[25]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[26]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[27]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[28]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[29]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[30]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_E[31]}]]
+create_debug_port u_ila_0 probe
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe1]
+set_property port_width 12 [get_debug_ports u_ila_0/probe1]
+connect_debug_port u_ila_0/probe1 [get_nets [list {U_FPGA_TOP/U_CORE/U_DP/AY_wr[0]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[1]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[2]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[3]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[4]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[5]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[6]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[7]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[8]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[9]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[10]} {U_FPGA_TOP/U_CORE/U_DP/AY_wr[11]}]]
+create_debug_port u_ila_0 probe
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe2]
+set_property port_width 32 [get_debug_ports u_ila_0/probe2]
+connect_debug_port u_ila_0/probe2 [get_nets [list {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[0]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[1]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[2]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[3]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[4]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[5]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[6]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[7]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[8]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[9]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[10]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[11]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[12]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[13]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[14]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[15]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[16]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[17]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[18]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[19]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[20]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[21]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[22]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[23]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[24]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[25]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[26]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[27]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[28]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[29]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[30]} {U_FPGA_TOP/U_CORE/U_DP/Q_ACC_O[31]}]]
+create_debug_port u_ila_0 probe
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe3]
+set_property port_width 1 [get_debug_ports u_ila_0/probe3]
+connect_debug_port u_ila_0/probe3 [get_nets [list U_FPGA_TOP/U_CORE/U_DP/write_pending_i]]
+set_property C_CLK_INPUT_FREQ_HZ 100000000 [get_debug_cores dbg_hub]
+set_property C_ENABLE_CLK_DIVIDER false [get_debug_cores dbg_hub]
+set_property C_USER_SCAN_CHAIN 1 [get_debug_cores dbg_hub]
+connect_debug_port dbg_hub/clk [get_nets Clk_vio]
