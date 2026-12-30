@@ -100,6 +100,8 @@ Sơ đồ trong thư mục `design`:
 |---|---|---|
 | [core_block_diagram.png](design/core_block_diagram.png) | Sơ đồ khối tổng quan của lõi | `rtl/pointwise_top.vhd` |
 | [io_interface.png](design/io_interface.png) | Giao diện vào/ra của lõi | `rtl/pointwise_top.vhd` |
+| [controller_io_interface.png](design/controller_io_interface.png) | Giao diện vào/ra của controller | `rtl/pointwise_controller.vhd` |
+| [datapath_io_interface.png](design/datapath_io_interface.png) | Giao diện vào/ra của datapath | `rtl/pointwise_datapath.vhd` |
 | [fsmd.png](design/fsmd.png) | FSMD của lõi | `rtl/pointwise_controller.vhd`, `rtl/pointwise_datapath.vhd` |
 | [fsm.png](design/fsm.png) | FSM của controller | `rtl/pointwise_controller.vhd` |
 | [datapath/datapath_top.png](design/datapath/datapath_top.png) | Toàn bộ datapath | `rtl/pointwise_datapath.vhd` |
